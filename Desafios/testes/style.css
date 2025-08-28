@@ -1,0 +1,12 @@
+body 
+{ font-style: oblique;
+    font-size: larger;
+    text-align: center;
+    background-color: darkcyan;
+
+}
+p {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

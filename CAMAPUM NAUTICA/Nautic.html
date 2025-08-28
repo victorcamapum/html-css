@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Náutica Camapum</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --azul-claro: #e0f3ff;
+      --azul-medio: #7dbde6;
+      --azul-escuro: #2a5d89;
+      --branco: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, rgba(42, 93, 137, 0.7), rgba(0, 0, 0, 0.3)),
+                  url('/mnt/data/920e8590-4458-452c-af32-748b556c4bff.png') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.8);
+      padding: 80px 20px 40px;
+      text-align: center;
+      color: var(--azul-escuro);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    nav {
+      background-color: rgba(42, 93, 137, 0.95);
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+      gap: 40px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--azul-claro);
+    }
+
+    section {
+      background-color: rgba(255, 255, 255, 0.96);
+      color: #333;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 40px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .intro h2 {
+      font-size: 2.5em;
+      color: var(--azul-escuro);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background-color: var(--branco);
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card h3 {
+      color: var(--azul-escuro);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      color: var(--azul-medio);
+    }
+
+    #contato ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    #contato li {
+      margin-bottom: 10px;
+    }
+
+    .galeria {
+      display: flex;
+      overflow-x: auto;
+      gap: 20px;
+      padding: 20px 0;
+      scroll-snap-type: x mandatory;
+    }
+
+    .galeria img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      scroll-snap-align: center;
+      flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: var(--azul-escuro);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Náutica Camapum</h1>
+    <p>Especialistas em vendas e aluguel de lanchas com conforto e segurança</p>
+  </header>
+
+  <nav>
+    <a href="#vendas">Vendas</a>
+    <a href="#alugueis">Aluguéis</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="intro">
+    <h2>Bem-vindo à Náutica Camapum</h2>
+    <p>Desfrute de uma experiência náutica de alto nível. Conheça nossas lanchas à venda e para aluguel com a melhor estrutura do litoral.</p>
+  </section>
+
+  <section class="galeria">
+    <img src="https://news.voguer.com.br/content/images/2024/01/Fam-lia.png" alt="Lancha 1">
+    <img src="https://paratybooking.com.br/wp-content/uploads/2020/01/passeio-de-lancha-em-paraty-rj-2.png" alt="Lancha 2">
+    <img src="https://destinoflorianopolis.com.br/wp-content/uploads/2017/12/passeio-de-lancha-em-florian%C3%B3polis.jpg" alt="Lancha 3">
+    <img src="https://cdn.paytour.com.br/assets/images/passeios-2000263/3a783f6429e2c900329f0242f2ec12f6/passeio%20de%20lancha%20em%20Boi%C3%A7ucanga.png" alt="Lancha 4">
+  </section>
+
+  <section id="vendas">
+    <h2>Lanchas à Venda</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://cdn.bombarco.com.br/vessels/Fibrafort-Focker%20242%20GTO-b9f11a0f23e30d6a6020b316.jpg" alt="Lancha A" />
+        <div class="card-content">
+          <h3>Focker 255 GTO</h3>
+          <p>Modelo 2024 com motor 300HP, acabamento premium e espaço gourmet.</p>
+          <p class="price">R$ 420.000</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://cdn.bombarco.com.br/vessels/Fibrafort-Focker%20212-c3b97683ae653f31f8705a21.jpeg" alt="Lancha B" />
+        <div class="card-content">
+          <h3>Focker 212</h3>
+          <p>Capacidade para 8 pessoas, ideal para passeios familiares ou corporativos.</p>
+          <p class="price">R$ 250.000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="alugueis">
+    <h2>Aluguel de Lanchas</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://nxboats.com.br/wp-content/uploads/2023/02/lancha-navegando-em-alto-mar.jpg" alt="Lancha C" />
+        <div class="card-content">
+          <h3>Lancha 1</h3>
+          <p>Lancha para eventos com sistema de som, bar e piloto incluso.</p>
+          <p class="price">R$ 2.000 / dia</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://perfilnautico.com.br/wp-content/uploads/2024/03/IMG_3112T3.jpg" alt="Lancha D" />
+        <div class="card-content">
+          <h3>Lancha 2</h3>
+          <p>Compacta e aconchegante, ideal para casais e pequenas aventuras.</p>
+          <p class="price">R$ 1.200 / dia</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Fale com nossa equipe para agendamentos ou mais informações:</p>
+    <ul>
+      <li><strong>Telefone:</strong> (99) 99999-9999</li>
+      <li><strong>Email:</strong> contato@nauticacamapum.com.br</li>
+      <li><strong>Endereço:</strong> Yate Clube, Imperatriz - MA</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Náutica Camapum. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

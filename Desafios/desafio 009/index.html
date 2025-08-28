@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="imagens/favicon.io.png" type="image/x-icon">
+    <title>Meus Vídeos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #000000;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #fafafa;
+            margin: 20px 0;
+        }
+        .video-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        .video-container a {
+            text-decoration: none;
+        }
+        .video-container img {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .video-container img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Vídeos Para Assistir</h1>
+    </header>
+    <main class="video-container">
+        <a href="pag01.html" rel="next">
+            <img src="imagens/thumb-html.png" width="350" alt="Curso de HTML - Introdução ao HTML">
+        </a>
+        <a href="pag02.html" rel="next">
+            <img src="imagens/thumb-js.png" width="350" alt="Curso de JavaScript - Aprenda JavaScript">
+        </a>
+        <a href="pag03.html" rel="next">
+            <img src="imagens/thumb-hardware.png" width="350" alt="Curso de Hardware - Conheça mais sobre computadores">
+        </a>
+        <a href="pag04.html" rel="next">
+            <img src="imagens/thumb-python.png" width="350" alt="Curso de Python - Seja um programador Python">
+        </a>
+    </main>
+</body>
+</html>
